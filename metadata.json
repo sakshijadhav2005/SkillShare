@@ -1,0 +1,5 @@
+{
+  "name": "SkillFlow",
+  "description": "A redesigned workshop discovery and booking platform focused on local experiences and frictionless UX.",
+  "requestFramePermissions": ["geolocation"]
+}
